@@ -4,6 +4,8 @@
 
 <h1 align="center">Playlist Buttons for YouTube</h1>
 
+<p align="center"><a href="https://github.com/LorenzoFeldens/Extension-Youtube/actions/workflows/package.yml"><img src="https://github.com/LorenzoFeldens/Extension-Youtube/actions/workflows/package.yml/badge.svg" alt="Package"></a></p>
+
 <p align="center">Botões de um clique nas miniaturas do YouTube que adicionam vídeos às suas playlists.</p>
 
 <p align="center">
@@ -68,6 +70,18 @@ pacote com ele.
 ```
 
 Gera `dist/playlist-buttons-for-youtube-<versão>.zip` só com os arquivos usados em tempo de execução.
+
+### Versões no GitHub
+
+O workflow **Package** gera o zip a cada push e pull request (o arquivo fica nos artefatos da execução). Para publicar uma versão:
+
+1. Atualize `version` no `manifest.json` (por exemplo, `1.3.0`) e faça o merge na `main`.
+2. Crie e envie a tag com o mesmo número:
+   ```powershell
+   git tag v1.3.0
+   git push origin v1.3.0
+   ```
+3. O workflow confere se a tag bate com o `manifest.json`, gera o zip e cria a **Release** com ele anexado. Envie esse zip para a Chrome Web Store.
 Aumente o campo `version` do `manifest.json` antes de cada envio para a loja.
 
 ## Estrutura do projeto
